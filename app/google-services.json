@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557554563194",
+    "project_id": "fragmento-app",
+    "storage_bucket": "fragmento-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557554563194:android:c4a1020790c41e044ca3c3",
+        "android_client_info": {
+          "package_name": "com.example.fragmento_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-E_JJI8Y2nfS5Y8Z3AsvBSZ7nectE644"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
